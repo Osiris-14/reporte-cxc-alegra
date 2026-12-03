@@ -1,4 +1,7 @@
 ﻿NumeroComprobante,Fecha,FechaVencimiento,Cliente,MontoTotal,BalancePendiente,Estado,Observaciones
+B0200004048,2026-12-03,2026-12-03,SONIA RAMIREZ,500.0,0.0,closed,"FACT: 0299
+EF:RD$ 500
+COTIZACION: 31429"
 B0200004047,2026-12-03,2026-12-16,INGEODOMSA SRL,39251.2,1.2,open,"FCT: 1366
 TRANF:RD$ 39,250
 BANCO: B.R
